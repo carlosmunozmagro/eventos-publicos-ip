@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-15T06:49:02Z",
+  "actualizado": "2026-11-22T06:53:51Z",
   "items": [
     {
       "id": "2026-09-28-oepm-pi-sector-alimentario",
@@ -384,6 +384,21 @@
       "gratuito": null,
       "anadido": "2026-09-27",
       "modificado": "2026-11-01"
+    },
+    {
+      "id": "2026-12-03-ompi-webinar-propiedad-intelectual-exportaciones",
+      "titulo": "Propiedad Intelectual y Exportaciones (seminario web de la OMPI)",
+      "descripcion": "Seminario web interregional de la OMPI, en inglés, sobre cómo gestionar la PI al entrar en nuevos mercados, con Inditex, Beko Corporate y Lucky Socks y orientación sobre los sistemas internacionales de patentes, marcas y diseños. Gratuito, con inscripción previa.",
+      "fecha_inicio": "2026-12-03",
+      "fecha_fin": "2026-12-03",
+      "hora": "10:30-12:30",
+      "modalidad": "online",
+      "ciudad": null,
+      "organizador": "OMPI · OEPM",
+      "url": "https://www.oepm.es/es/detalle-evento/3-12-2026-Propiedad-Intelectual-y-Exportaciones/",
+      "categoria": "institucional",
+      "gratuito": true,
+      "anadido": "2026-11-22"
     },
     {
       "id": "2026-12-08-euipo-seguimiento-jurisprudencia-q3-q4",
