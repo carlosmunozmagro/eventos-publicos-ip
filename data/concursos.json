@@ -1,6 +1,21 @@
 {
-  "actualizado": "2026-10-01T21:24:55Z",
+  "actualizado": "2026-11-23T06:50:09Z",
   "items": [
+    {
+      "id": "2026-11-20-euipo-premios-designeuropa-2027",
+      "tipo": "premio",
+      "titulo": "Premios DesignEuropa 2027",
+      "resumen": "Premios de la EUIPO a los diseños registrados de la UE más destacados, en cinco categorías: trayectoria, próxima generación (hasta 29 años), industria, emprendedores y pequeñas empresas, e internacional (nueva). La ceremonia será en Praga.",
+      "organismo": "Oficina de Propiedad Intelectual de la Unión Europea (EUIPO)",
+      "ambito": "UE",
+      "lugar": "Praga",
+      "fecha": "2026-11-20",
+      "fecha_limite": "2027-02-14",
+      "fuente": "EUIPO",
+      "url": "https://www.euipo.europa.eu/es/designs/designeuropa-awards",
+      "categoria": "disenos",
+      "anadido": "2026-11-23"
+    },
     {
       "id": "2026-09-30-bsc-valorizacion-tecnologica-x4hpc",
       "tipo": "licitacion",
