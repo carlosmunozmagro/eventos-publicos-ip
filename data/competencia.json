@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-21T06:55:10Z",
+  "actualizado": "2026-11-25T06:54:57Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,39 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-11-24-elzaburu-argentina-aprueba-adhesion-pct",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "Argentina aprueba su adhesión al PCT tras casi tres décadas de tramitación",
+      "resumen": "El Senado argentino aprobó el 19 de noviembre la adhesión al Tratado de Cooperación en materia de Patentes; Elzaburu explica los pasos pendientes (promulgación, publicación y depósito del instrumento) para que sea efectiva.",
+      "fecha": "2026-11-24",
+      "url": "https://elzaburu.com/actualidad/blog/argentina-aprueba-adhesion-pct/",
+      "categoria": "patentes",
+      "anadido": "2026-11-25"
+    },
+    {
+      "id": "2026-11-24-elzaburu-transferencia-tecnologica-licencia-know-how",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "Transferencia tecnológica: valor de una licencia, titularidad de los resultados y know-how",
+      "resumen": "A raíz de la actualización de los modelos de contratos de transferencia tecnológica de la OEPM, Elzaburu analiza cómo fijar el valor de una licencia, la titularidad de los resultados y la protección del know-how.",
+      "fecha": "2026-11-24",
+      "url": "https://elzaburu.com/actualidad/blog/transferencia-tecnologica-valor-licencia-titularidad-resultados-know-how/",
+      "categoria": "patentes",
+      "anadido": "2026-11-25"
+    },
+    {
+      "id": "2026-11-24-pons-ip-lidera-ranking-historico-marcas-ue",
+      "despacho": "pons-ip",
+      "tipo": "reconocimiento",
+      "titulo": "PONS IP lidera el ranking histórico español de Marcas de la Unión Europea en los 30 años del sistema comunitario",
+      "resumen": "Con motivo de los 30 años de la marca de la UE, PONS IP se sitúa como la compañía española con más solicitudes desde 1996. España suma 232.376 solicitudes hasta agosto de 2026, con un máximo histórico de 12.703 en 2025, y es el tercer país de la UE.",
+      "fecha": "2026-11-24",
+      "url": "https://ponsip.com/ip-news/actualidad/pons-ip-lidera-el-ranking-historico-espanol-de-marcas-de-la-union-europea-en-los-30-anos-del-sistema-comunitario/",
+      "categoria": "marcas",
+      "anadido": "2026-11-25"
+    },
     {
       "id": "2026-11-20-pons-ip-forum-europeo-ia-alicante",
       "despacho": "pons-ip",
