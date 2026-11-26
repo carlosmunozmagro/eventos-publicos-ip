@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-11-23T06:50:09Z",
+  "actualizado": "2026-11-26T06:55:39Z",
   "items": [
+    {
+      "etiquetas": [
+        "PCT",
+        "OMPI",
+        "Patentes",
+        "BOE"
+      ],
+      "destacado": false,
+      "id": "2026-11-26-boe-modificaciones-reglamento-pct",
+      "titulo": "El BOE publica las modificaciones del Reglamento del PCT adoptadas en 2024",
+      "resumen": "El BOE publica las modificaciones del Reglamento del Tratado de Cooperación en materia de Patentes adoptadas por la Asamblea de la Unión PCT el 17 de julio de 2024. Los cambios en las reglas 26, 89 bis y 92 rigen en España desde el 1 de julio de 2025, y los de las reglas 33 y 64 (documentación mínima de búsqueda) desde el 1 de enero de 2026.",
+      "fecha": "2026-11-26",
+      "fuente": "BOE",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24797",
+      "categoria": "normativa",
+      "anadido": "2026-11-26"
+    },
     {
       "etiquetas": [
         "EUIPO",
