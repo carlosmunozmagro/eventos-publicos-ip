@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-25T06:54:57Z",
+  "actualizado": "2026-11-27T06:56:21Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,16 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-11-26-pons-ip-juan-camilo-amaya-director-colombia",
+      "despacho": "pons-ip",
+      "tipo": "corporativo",
+      "titulo": "Juan Camilo Amaya, nuevo director General de PONS IP Colombia",
+      "resumen": "PONS IP nombra a Juan Camilo Amaya, hasta ahora subdirector de la oficina, director general de PONS IP Colombia, donde liderará el equipo y la estrategia de la consultora en Colombia y Latinoamérica.",
+      "fecha": "2026-11-26",
+      "url": "https://ponsip.com/ip-news/actualidad/juan-camilo-amaya-nuevo-director-general-depons-ip-colombia/",
+      "anadido": "2026-11-27"
+    },
     {
       "id": "2026-11-24-elzaburu-argentina-aprueba-adhesion-pct",
       "despacho": "elzaburu",
