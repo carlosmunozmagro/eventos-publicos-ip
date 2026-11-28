@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-22T06:53:51Z",
+  "actualizado": "2026-11-28T06:54:18Z",
   "items": [
     {
       "id": "2026-09-28-oepm-pi-sector-alimentario",
@@ -384,6 +384,21 @@
       "gratuito": null,
       "anadido": "2026-09-27",
       "modificado": "2026-11-01"
+    },
+    {
+      "id": "2026-12-02-clarke-modet-pi-evaluacion-proyectos-innovacion",
+      "titulo": "El peso de la Propiedad Industrial en la evaluación de proyectos de innovación",
+      "descripcion": "Jornada de ClarkeModet sobre cómo la estrategia de PI mejora el éxito en convocatorias públicas de financiación, el convenio CDTI-OEPM y el Patent Box, con ponentes de la OEPM, el CDTI, ClarkeModet y Arosa I+D. Sala de la Cierva, C/ Suero de Quiñones 34.",
+      "fecha_inicio": "2026-12-02",
+      "fecha_fin": "2026-12-02",
+      "hora": "09:30-12:00",
+      "modalidad": "presencial",
+      "ciudad": "Madrid",
+      "organizador": "ClarkeModet",
+      "url": "https://www.oepm.es/es/detalle-evento/2-12-2026-El-peso-de-la-Propiedad-Industrial-en-la-evaluacion-de-proyectos-de-innovacion-Clarke-Modet/",
+      "categoria": "patentes",
+      "gratuito": true,
+      "anadido": "2026-11-28"
     },
     {
       "id": "2026-12-03-ompi-webinar-propiedad-intelectual-exportaciones",

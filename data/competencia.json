@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T06:56:21Z",
+  "actualizado": "2026-11-28T06:54:18Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,41 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-11-28-clarke-modet-jornada-pi-evaluacion-proyectos",
+      "despacho": "clarke-modet",
+      "tipo": "evento",
+      "titulo": "Jornada «El peso de la Propiedad Industrial en la evaluación de proyectos de innovación»",
+      "resumen": "ClarkeModet organiza en sus oficinas de Madrid una jornada gratuita sobre PI y financiación pública de la innovación, con la OEPM, el CDTI y Arosa I+D (convenio CDTI-OEPM, Patent Box).",
+      "fecha": "2026-11-28",
+      "url": "https://www.oepm.es/es/detalle-evento/2-12-2026-El-peso-de-la-Propiedad-Industrial-en-la-evaluacion-de-proyectos-de-innovacion-Clarke-Modet/",
+      "categoria": "patentes",
+      "fecha_evento": "2026-12-02",
+      "ciudad": "Madrid",
+      "organiza": true,
+      "anadido": "2026-11-28"
+    },
+    {
+      "id": "2026-11-27-curell-best-lawyers-spain",
+      "despacho": "curell-sunol",
+      "tipo": "reconocimiento",
+      "titulo": "Curell Suñol, reconocido en The Best Lawyers in Spain",
+      "resumen": "The Best Lawyers in Spain incluye a seis socios de Curell Suñol (María Ceballos, Santiago Jordà, Isabela Robledo McClymont, Mercè Hernández, Emil Edissonov y Nèstor Corominas) en Intellectual Property Law y European Union Law.",
+      "fecha": "2026-11-27",
+      "url": "https://curell.com/curell-sunol-ha-sido-galardonado-en-%f0%9d%97%a7%f0%9d%97%b5%f0%9d%97%b2-%f0%9d%97%95%f0%9d%97%b2%f0%9d%98%80%f0%9d%98%81-%f0%9d%97%9f%f0%9d%97%ae%f0%9d%98%84%f0%9d%98%86%f0%9d%97%b2%f0%9d%97%bf/",
+      "anadido": "2026-11-28"
+    },
+    {
+      "id": "2026-11-27-pons-ip-foro-europeo-andema-barcelona",
+      "despacho": "pons-ip",
+      "tipo": "articulo",
+      "titulo": "Europa pone el foco en los activos intangibles para impulsar su competitividad",
+      "resumen": "Luis Ignacio Vicente e Iván Sempere participaron por PONS IP en el IV Foro Europeo de Propiedad Industrial de ANDEMA, con apoyo de la OEPM, celebrado en La Pedrera de Barcelona con más de 300 profesionales y unos 60 ponentes.",
+      "fecha": "2026-11-27",
+      "url": "https://ponsip.com/ip-news/actualidad/europa-pone-el-foco-en-los-activos-intangibles-para-impulsar-su-competitividad/",
+      "categoria": "marcas",
+      "anadido": "2026-11-28"
+    },
     {
       "id": "2026-11-26-pons-ip-juan-camilo-amaya-director-colombia",
       "despacho": "pons-ip",
