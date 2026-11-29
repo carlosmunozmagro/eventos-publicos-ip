@@ -151,7 +151,7 @@ publicaciones se guardan igual que las de la competencia (bajo `"competencia"` e
 `"despacho": "pons-ip"`), pero la web las muestra en la pestaña **PONS IP** y las usa como referencia
 en la tabla de cifras de la competencia.
 
-- Fuente: `curl -s "https://www.ponsip.com/wp-json/wp/v2/posts?per_page=50&after=<AAAA-MM-DD>T00:00:00&_fields=date,link,title,excerpt"`
+- Fuente: `curl -s "https://ponsip.com/wp-json/wp/v2/posts?per_page=50&after=<AAAA-MM-DD>T00:00:00&_fields=date,link,title,excerpt"`
   desde la fecha de la última publicación de `pons-ip` registrada. Añade **todas** las publicaciones
   nuevas (no se filtran como las de la competencia).
 - `tipo`: `reconocimiento` (rankings y premios), `caso` (litigios o expedientes ganados para clientes),

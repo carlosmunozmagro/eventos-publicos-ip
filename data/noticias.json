@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-26T06:55:39Z",
+  "actualizado": "2026-11-29T06:50:07Z",
   "items": [
     {
       "etiquetas": [
@@ -17,6 +17,23 @@
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24797",
       "categoria": "normativa",
       "anadido": "2026-11-26"
+    },
+    {
+      "etiquetas": [
+        "OEPM",
+        "Falsificaciones",
+        "ANDEMA",
+        "Observancia"
+      ],
+      "destacado": false,
+      "id": "2026-11-26-oepm-campana-anual-contra-falsificaciones",
+      "titulo": "El Ministerio de Industria y la OEPM lanzan su campaña anual contra el consumo de falsificaciones",
+      "resumen": "La campaña de concienciación de 2026 se presentó en el IV Foro Europeo de Propiedad Industrial de ANDEMA. Advierte de los riesgos de las falsificaciones para la salud y el medio ambiente, así como de sus pérdidas económicas, y recuerda que una buena parte de lo incautado el año pasado fueron alimentos, bebidas, medicamentos y cosméticos.",
+      "fecha": "2026-11-26",
+      "fuente": "OEPM",
+      "url": "https://www.oepm.es/es/detalle-noticia/El-Ministerio-de-Industria-y-Turismo-y-la-Oficina-Espanola-de-Patentes-y-Marcas-lanzan-su-campana-anual-contra-el-consumo-de-falsificaciones/",
+      "categoria": "marcas",
+      "anadido": "2026-11-29"
     },
     {
       "etiquetas": [
