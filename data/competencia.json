@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T06:54:18Z",
+  "actualizado": "2026-12-02T06:50:30Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,27 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-01-elzaburu-falsificaciones-ue-2025-record",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "Falsificaciones en la UE en 2025: récord de 196 millones de artículos intervenidos y el papel de España",
+      "resumen": "Elzaburu analiza el informe de la EUIPO y la Comisión Europea sobre 2025: más de 196 millones de artículos intervenidos (6.320 millones de euros, un 67 % más que en 2024), y España concentra más de la mitad del valor retenido en las fronteras exteriores de la UE.",
+      "fecha": "2026-12-01",
+      "url": "https://elzaburu.com/actualidad/blog/falsificaciones-ue-2025-record-196-millones-articulos-intervenidos-espana/",
+      "categoria": "marcas",
+      "anadido": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-pons-ip-nueva-web-identidad-corporativa",
+      "despacho": "pons-ip",
+      "tipo": "corporativo",
+      "titulo": "PONS IP impulsa una nueva etapa para conectar la gestión de activos intangibles con la creación de valor empresarial",
+      "resumen": "PONS IP presenta una nueva web e identidad corporativa como expresión de la evolución de su modelo de consultoría, con la que refuerza su apuesta por conectar propiedad industrial e intelectual, innovación y estrategia empresarial.",
+      "fecha": "2026-12-01",
+      "url": "https://ponsip.com/ip-news/actualidad/pons-ip-impulsa-una-nueva-etapa-para-conectar-la-gestion-de-activos-intangibles-con-la-creacion-de-valor-empresarial/",
+      "anadido": "2026-12-02"
+    },
     {
       "id": "2026-11-28-clarke-modet-jornada-pi-evaluacion-proyectos",
       "despacho": "clarke-modet",
