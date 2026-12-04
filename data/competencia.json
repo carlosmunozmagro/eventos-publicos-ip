@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T06:50:30Z",
+  "actualizado": "2026-12-04T06:51:36Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,39 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-03-elzaburu-caso-anthropic-indemnizaciones-pi-ia",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "El caso Anthropic: indemnizaciones por infracción de propiedad intelectual en la IA",
+      "resumen": "A partir de la advertencia del folleto de salida a bolsa de Anthropic sobre la posible insuficiencia de sus seguros ante reclamaciones por infracción de PI, Elzaburu analiza las dificultades para acreditar y cuantificar daños por infracción en la IA.",
+      "fecha": "2026-12-03",
+      "url": "https://elzaburu.com/actualidad/blog/caso-anthropic-indemnizaciones-propiedad-intelectual-ia/",
+      "categoria": "derechos-autor",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-pons-ip-iam-strategy-300-global-leaders-2027",
+      "despacho": "pons-ip",
+      "tipo": "reconocimiento",
+      "titulo": "Luis Ignacio Vicente y Guillermo Criado, reconocidos en IAM Strategy 300 «Global Leaders 2027»",
+      "resumen": "Luis Ignacio Vicente, Strategic Advisor, y Guillermo Criado, director of International Business Development de PONS IP, figuran por segundo año consecutivo en la selección IAM Strategy 300 Global Leaders.",
+      "fecha": "2026-12-03",
+      "url": "https://ponsip.com/ip-news/actualidad/luis-ignacio-vicente-y-guillermo-criado-reconocidos-en-strategy-300-global-leaders-2027/",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-pons-ip-qubip-ciberseguridad-postcuantica",
+      "despacho": "pons-ip",
+      "tipo": "corporativo",
+      "titulo": "QUBIP culmina tres años de trabajo para avanzar en la ciberseguridad postcuántica",
+      "resumen": "El proyecto europeo QUBIP, en el que participa el Área de Consultoría de Innovación Tecnológica de PONS IP, concluye tres años de investigación para facilitar la transición de las infraestructuras digitales europeas a la criptografía postcuántica.",
+      "fecha": "2026-12-03",
+      "url": "https://ponsip.com/ip-news/gestion-de-activos-intangibles/qubip-concludes-three-years-of-research-to-advance-post-quantum-cybersecurity/",
+      "relevante": false,
+      "motivo_no_comparable": "proyecto de I+D en ciberseguridad, fuera del ámbito de la PI",
+      "anadido": "2026-12-04"
+    },
     {
       "id": "2026-12-01-elzaburu-falsificaciones-ue-2025-record",
       "despacho": "elzaburu",
