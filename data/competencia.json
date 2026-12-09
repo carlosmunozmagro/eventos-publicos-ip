@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T06:51:36Z",
+  "actualizado": "2026-12-09T06:48:47Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,17 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-08-elzaburu-solicitudes-marcas-2025-wipi",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "Las solicitudes de marcas se recuperan en 2025: India lidera el crecimiento mundial",
+      "resumen": "Según el informe World Intellectual Property Indicators 2026 de la OMPI, en 2025 se presentaron unos 12,2 millones de solicitudes de marca en el mundo (un 4 % más), con India aportando el 17 % del incremento; en España la actividad marcaria creció un 13,9 %.",
+      "fecha": "2026-12-08",
+      "url": "https://elzaburu.com/actualidad/blog/solicitudes-marcas-recuperan-2025-india-lidera-crecimiento-mundial/",
+      "categoria": "marcas",
+      "anadido": "2026-12-09"
+    },
     {
       "id": "2026-12-03-elzaburu-caso-anthropic-indemnizaciones-pi-ia",
       "despacho": "elzaburu",
