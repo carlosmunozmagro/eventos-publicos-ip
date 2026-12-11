@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-04T06:51:36Z",
+  "actualizado": "2026-12-11T06:52:37Z",
   "items": [
+    {
+      "etiquetas": [
+        "EPO",
+        "OEPM",
+        "Inteligencia artificial",
+        "Medicina",
+        "Estadísticas"
+      ],
+      "destacado": false,
+      "id": "2026-12-10-oepm-espana-top20-patentes-ia-medicina",
+      "titulo": "España se sitúa entre los 20 países del mundo con más patentes de inteligencia artificial aplicada a la medicina",
+      "resumen": "Según un estudio de la EPO recogido por la OEPM, las patentes de IA aplicada a la medicina crecieron un 22 % anual entre 2015 y 2024. España ocupa el puesto 20 del mundo y el 10 de Europa, con 361 familias de patentes internacionales, y destaca en diagnóstico in vitro, terapias de salud mental y descubrimiento de fármacos asistido por IA.",
+      "fecha": "2026-12-10",
+      "fuente": "OEPM",
+      "url": "https://www.oepm.es/es/detalle-noticia/Espana-se-situa-entre-los-20-paises-del-mundo-con-mas-patentes-de-Inteligencia-Artificial-aplicada-a-la-medicina/",
+      "categoria": "patentes",
+      "anadido": "2026-12-11"
+    },
     {
       "etiquetas": [
         "OEPM",
